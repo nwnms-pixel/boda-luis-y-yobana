@@ -522,3 +522,39 @@ body {
   margin-top: 6px;
   opacity: 0.9;
 }
+
+.rsvp-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.btn-rsvp {
+  display: inline-block;
+  width: 100%;
+  max-width: 280px;
+  padding: 14px 20px;
+  border-radius: 50px;
+  background-color: #9e6b78; /* El mismo tono de tu botón actual */
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(158, 107, 120, 0.25);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-rsvp-outline {
+  background-color: transparent;
+  color: #9e6b78;
+  border: 1.5px solid #9e6b78;
+  box-shadow: none;
+}
+
+.btn-rsvp:active {
+  transform: scale(0.97);
+}
